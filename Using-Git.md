@@ -50,7 +50,7 @@ Once you have an account, go to the [ME471](https://github.com/donnaaboise/ME471
 
 In order to be able to push changes to your fork of the main repo, you will need to add yourself as a "remote". 
 
-    $ git remote add <remote_name> https://github.com/<your account name>/ME471-571-spring2020.git
+    $ git remote add <<remote_name>> https://github.com/<your account name>/ME471-571-spring2020.git
 
 For a <remote_name>, you might want to use your own name, for example.   
 
@@ -61,6 +61,49 @@ You can see that you successfully added yourself as a remote by issuing the comm
     origin  git@github.com:donnaaboise/ME471-571-spring2020.git (push)
 
 You should see the above, plus to more lines showing links to your version of the repo. 
+
+
+## Some basic Git commands : 
+
+Suppose you have just made a change to your Jupyter notebook, or some other file, and want to save it to your git repo.  How to you push this change to your repository?  There is a three-step procedure.  For sake of example, let's suppose the file you want to change is "myfile.py", in the directory "Week_02/Wed".  
+
+    $ cd Week_02/Wed
+    $ ls
+    myfile.py
+    $ more myfile.py
+    more myfile.py
+
+
+Let's make a small change to this file using `cat` (enter Ctrl-C to exit) : 
+
+    $ cat >> myfile.py
+    $ cat >> myfile.py
+    print("Goodbye!")
+    ^C
+    $ more myfile.py 
+    print("Hello, World!")
+    print("Goodbye!")
+
+And run it to make sure it works before committing it : 
+
+    $ python myfile.py
+    Hello, World!
+    Goodbye!   
+
+So now, you want to update your changes : 
+
+    $ git status
+    On branch master
+    Your branch is ahead of 'origin/master' by 1 commit.
+    (use "git push" to publish your local commits)
+
+    Changes not staged for commit:
+    (use "git add <file>..." to update what will be committed)
+    (use "git restore <file>..." to discard changes in working directory)
+        modified:   <span style="font-color=red">myfile.py</span>
+
+    no changes added to commit (use "git add" and/or "git commit -a")
+
 
 
 
