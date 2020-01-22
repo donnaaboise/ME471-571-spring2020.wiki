@@ -41,7 +41,8 @@ This will 'clone' the repository into your newly created directory.   You should
 
 ## Obtaining an account on GitHub
 
-If you don't already have an account on Git, I suggest you get one.   The reason for this is that you will want to have your own version of the source code we use in class.  That way, you can made modifications, etc and save them to your "fork" of the repository.  Navigate to the main [GitHub](www.github.com) page now and create an account.  
+If you don't already have an account on Git, I suggest you get one.   The reason for this is that you will want to have your own version of the source code we use in class.  That way, you can made modifications, etc and save them to your "fork" of the repository.  Navigate to the main 
+[GitHub](http://www.github.com) page now and create an account.  
 
 Once you have an account, go to the [ME471](https://github.com/donnaaboise/ME471-571-spring2018) site and hit "Fork" in the upper right corner.  This will create a copy of the repository in your own account.  You will have permission to write to this copy of the repository, so this will be a good way for your to store any changes you might make.   Of course, everything you do here will be public, so you may not want to store your homework solutions here. 
 
