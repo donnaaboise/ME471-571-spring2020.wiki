@@ -13,6 +13,9 @@ You can check your version of git with this command :
     $ git --version
     git version 2.24.0
 
+
+## Cloning the Parallel Computing site
+
 Once you have git installed, do the following. 
 
     $ cd
@@ -34,4 +37,30 @@ This will 'clone' the repository into your newly created directory.   You should
     -rw-r--r-- 1 calhoun staff 1.2K Jan 16 21:09 pipe_demo0.ipynb
     -rw-r--r-- 1 calhoun staff  16K Jan 15 15:38 shell_demo0.ipynb
     -rw-r--r-- 1 calhoun staff  63K Jan 15 15:51 shell_demo1.ipynb
+
+
+## Obtaining an account on GitHub
+
+If you don't already have an account on Git, I suggest you get one.   The reason for this is that you will want to have your own version of the source code we use in class.  That way, you can made modifications, etc and save them to your "fork" of the repository.  
+
+Once you have an account, go to the [ME471](https://github.com/donnaaboise/ME471-571-spring2018) site and hit "Fork" in the upper right corner.  This will create a copy of the repository in your own account.  You will have permission to write to this copy of the repository, so this will be a good way for your to store any changes you might make.   Of course, everything you do here will be public, so you may not want to store your homework solutions here. 
+
+### Add yourself as a "remote"
+
+In order to be able to push changes to your fork of the main repo, you will need to add yourself as a "remote". 
+
+    $ git remote add <remote_name> https://github.com/<your account name>/ME471-571-spring2020.git
+
+For a <remote_name>, you might want to use your own name, for example.   
+
+You can see that you successfully added yourself as a remote by issuing the command
+
+    $ git remote -vv
+    origin  git@github.com:donnaaboise/ME471-571-spring2020.git (fetch)
+    origin  git@github.com:donnaaboise/ME471-571-spring2020.git (push)
+
+You should see the above, plus to more lines showing links to your version of the repo. 
+
+
+
 
