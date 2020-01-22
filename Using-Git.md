@@ -100,11 +100,46 @@ So now, you want to update your changes :
     Changes not staged for commit:
     (use "git add <file>..." to update what will be committed)
     (use "git restore <file>..." to discard changes in working directory)
-        modified:   <span style="font-color=red">myfile.py</span>
+        modified:   myfile.py
 
     no changes added to commit (use "git add" and/or "git commit -a")
 
+You see that your file 'myfile.py' has been changed.  So now, you want to "add" your changes (or stage them) and then commit the changes. 
 
+    $ git add myfile.py
 
+and check its status
+
+    $ git status .
+    On branch master
+    Your branch is ahead of 'origin/master' by 1 commit.
+       (use "git push" to publish your local commits)
+
+    Changes to be committed:
+      (use "git restore --staged <file>..." to unstage)
+            modified:   myfile.py
+
+Commit the file (and add a message): 
+
+    $ git commit -m "Updated with new message"
+    [master 2d1dddb] Updated with new message
+     1 file changed, 1 insertion(+)
+
+and finally push your changes. 
+
+    $ git push <remote_name>
+    Enumerating objects: 14, done.
+    Counting objects: 100% (14/14), done.
+    Delta compression using up to 8 threads
+    Compressing objects: 100% (4/4), done.
+    Writing objects: 100% (10/10), 734 bytes | 734.00 KiB/s, done.
+    Total 10 (delta 2), reused 0 (delta 0)
+    remote: Resolving deltas: 100% (2/2), completed with 1 local object.
+    To github.com:donnaaboise/ME471-571-spring2020.git
+       dcdad58..2d1dddb  master -> master
+
+Note that if you leave off the <remote_name>, you will get an error, since you do not have permission to push to 'origin'.   
+
+That is it!  
 
 
