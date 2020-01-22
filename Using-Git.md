@@ -1,0 +1,37 @@
+# Using Git version control
+
+If you'd like to have the latest demonstration codes easily available, you can "clone" them from the Git repository.  
+
+First, make sure you have the Git version control system.   To see if you have it, try
+
+    $ which git
+
+If nothing is returned (or `git` is not found), you will need to install it.  You can easily install it through  Mac Ports (OSX), HomeBrew (OSX), apt-get (Ubuntu Linux), yum (RedHat) or some  other package manager.  
+
+You can check your version of git with this command : 
+
+    $ git --version
+    git version 2.24.0
+
+Once you have git installed, do the following. 
+
+    $ cd
+    $ mkdir Parallel_Computing    # or any name you'd like
+    $ cd Parallel_Computing
+    $ git clone https://github.com/donnaaboise/ME471-571-spring2020.git
+
+This will 'clone' the repository into your newly created directory.   You should see something like this : 
+
+    $ cd ME471-571-spring2020
+    $ ls -lh Week_01/Wed
+    total 240K
+    -rw-r--r-- 1 calhoun staff 5.3K Jan 15 20:21 mean_demo0.ipynb
+    -rw-r--r-- 1 calhoun staff  71K Jan 15 17:30 mean_demo1.ipynb
+    -rw-r--r-- 1 calhoun staff  62K Jan 15 13:50 multiprocessing_demo0.ipynb
+    -rw-r--r-- 1 calhoun staff 3.9K Jan 15 17:10 multiprocessing_demo1.ipynb
+    -rw-r--r-- 1 calhoun staff 1.4K Jan 15 16:15 multiprocessing_demo2.ipynb
+    -rw-r--r-- 1 calhoun staff 1.4K Jan 15 15:17 overview_01_15_2020.ipynb
+    -rw-r--r-- 1 calhoun staff 1.2K Jan 16 21:09 pipe_demo0.ipynb
+    -rw-r--r-- 1 calhoun staff  16K Jan 15 15:38 shell_demo0.ipynb
+    -rw-r--r-- 1 calhoun staff  63K Jan 15 15:51 shell_demo1.ipynb
+
