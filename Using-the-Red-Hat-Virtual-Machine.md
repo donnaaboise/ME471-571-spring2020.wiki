@@ -1,5 +1,7 @@
-### Logging into the virtual machine.  
+ 
 You should all have accounts on OITs "Virtual Machine".  This is basically a custom built bare-bones Red Hat installation.   We all have access to this machine, but there is no scheduling.  
+
+### Logging into the virtual machine. 
 If you are on  campus, you can log in to the VM through a terminal window using your BSU username and password.
 For example, you can log in as 
 
