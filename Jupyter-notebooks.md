@@ -24,6 +24,14 @@ again, replacing the port number with your port value.
 
 You can now create, edit, and run  Jupyter notebooks that are stored on the remote machine.  
 
+## More information
+
+For more information on how to run Jupyter notebooks remotely, see 
+
+* [Running a Jupyter notebook from a remote server](https://ljvmiranda921.github.io/notebook/2018/01/31/running-a-jupyter-notebook/)
+* [Running Jupyter notebooks remotely with slurm](https://alexanderlabwhoi.github.io/post/2019-03-08_jpn-slurm/)
+
+
 ### Copy local notebooks to remote machine
 
 To copy locally stored notebooks to the remote machine, do the following
