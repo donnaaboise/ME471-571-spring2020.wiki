@@ -24,7 +24,7 @@ Some useful and interesting  links
 
 * [MPI Tutorial](https://www.math.tu-cottbus.de/%7Ekd/parallel/mpi/mpi-course.book_1.html).  A Tutorial provided by the University of Cottbus (Germany). 
 
-* [LLNL MPI Reference](https://computing.llnl.gov/tutorials/mpi/). Tutorial provided by Lawrence Livermore National Lab. 
+* [LLNL MPI Reference](https://hpc-tutorials.llnl.gov/mpi/). Tutorial provided by Lawrence Livermore National Lab. 
 
 * [MPI Forum](http://mpi-forum.org).  This link provides latest information on the MPI Standard.  
 
